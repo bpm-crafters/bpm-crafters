@@ -24,6 +24,7 @@ export default defineConfig({
   // those out of the generated site.
   srcExclude: [
     'README.md',
+    'AGENTS.md',
     'CONTRIBUTING.md',
     'CODE_OF_CONDUCT.md',
     '.context/**',
